@@ -26,15 +26,6 @@ import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Locale;
 
-/**
- * Form for creating a new Lost / Found advert.
- *
- * In addition to the basic fields from the wireframe, this screen handles the
- * three subtask requirements:
- *   - lets the user pick a category from a Spinner
- *   - lets the user attach an image (mandatory before save)
- *   - stamps the advert with the current time on save
- */
 public class CreateAdvertActivity extends AppCompatActivity {
 
     private RadioGroup rgPostType;

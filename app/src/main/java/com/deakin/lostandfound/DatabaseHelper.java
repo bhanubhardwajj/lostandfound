@@ -8,19 +8,9 @@ import android.database.sqlite.SQLiteOpenHelper;
 
 import java.util.ArrayList;
 import java.util.List;
-
-/**
- * Handles all of the SQLite work for the Lost & Found app.
- *
- * Schema-wise I went with one flat "items" table because the app only really
- * has the one entity right now. If the app grows (users, comments, etc.) this
- * is where I'd start splitting things out.
- */
 public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DB_NAME = "lost_and_found.db";
-    // Bumped to v2 when I added the category, image_path and timestamp columns
-    // for the 7.1 subtasks.
     private static final int DB_VERSION = 2;
 
     public static final String TABLE_ITEMS = "items";
@@ -89,10 +79,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     /**
      * Pull all adverts back out of the DB, newest first.
-     *
-     * @param categoryFilter pass null or "All" to get everything, otherwise a
-     *                       category string like "Electronics" to filter on it
-     * @param search         optional text to match against name/description, or null
      */
     public List<Item> getAllItems(String categoryFilter, String search) {
         List<Item> items = new ArrayList<>();
