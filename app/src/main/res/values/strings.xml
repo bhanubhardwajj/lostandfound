@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lost &amp; Found</string>
+    <string name="main_subtitle">Reunite lost items with their owners</string>
+
+    <string name="create_a_new_advert">Create a new advert</string>
+    <string name="show_all_lost_and_found_items">Show all lost &amp; found items</string>
+
+    <string name="create_new_advert">Create a new advert</string>
+    <string name="lost_and_found_items">Lost &amp; Found Items</string>
+    <string name="item_details">Item details</string>
+
+    <string name="post_type">Post type</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="description">Description</string>
+    <string name="date">Date</string>
+    <string name="location">Location</string>
+    <string name="category">Category</string>
+    <string name="image">Image</string>
+
+    <string name="hint_name">e.g. Apple AirPods</string>
+    <string name="hint_phone">e.g. 0412 345 678</string>
+    <string name="hint_description">A few words about the item…</string>
+    <string name="hint_date">Tap to pick a date</string>
+    <string name="hint_location">e.g. Burwood campus, Building LB</string>
+    <string name="hint_choose">Choose category</string>
+
+    <string name="pick_image">Choose photo</string>
+    <string name="image_preview">Photo preview</string>
+
+    <string name="save">Save</string>
+    <string name="remove">Remove</string>
+
+    <string name="search_hint">Search by name or description</string>
+    <string name="filter_by">Filter by category:</string>
+    <string name="empty_list">No adverts yet — try creating one!</string>
+
+    <string name="label_post_type">Post type:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_date">Date:</string>
+    <string name="label_category">Category:</string>
+
+    <!--
+        Categories used by both the create-advert Spinner and the filter
+        Spinner on the list screen. The "with_all" variant prepends "All"
+        which doubles as the "no filter" choice.
+    -->
+    <string-array name="categories">
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Documents</item>
+        <item>Clothing</item>
+        <item>Keys</item>
+        <item>Bags</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="categories_with_all">
+        <item>All</item>
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Documents</item>
+        <item>Clothing</item>
+        <item>Keys</item>
+        <item>Bags</item>
+        <item>Other</item>
+    </string-array>
+</resources>
